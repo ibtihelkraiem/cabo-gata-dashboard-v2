@@ -1,0 +1,51 @@
+year,risk_class,class,percentage,percent
+2015-2016,Very Low,Very Low,35.0,35.0
+2015-2016,Low,Low,30.0,30.0
+2015-2016,Moderate,Moderate,25.0,25.0
+2015-2016,High,High,7.5,7.5
+2015-2016,Very High,Very High,2.5,2.5
+2016-2017,Very Low,Very Low,32.0,32.0
+2016-2017,Low,Low,31.0,31.0
+2016-2017,Moderate,Moderate,24.0,24.0
+2016-2017,High,High,8.0,8.0
+2016-2017,Very High,Very High,5.0,5.0
+2017-2018,Very Low,Very Low,25.2,25.2
+2017-2018,Low,Low,22.0,22.0
+2017-2018,Moderate,Moderate,28.0,28.0
+2017-2018,High,High,2.4,2.4
+2017-2018,Very High,Very High,22.4,22.4
+2018-2019,Very Low,Very Low,28.0,28.0
+2018-2019,Low,Low,26.0,26.0
+2018-2019,Moderate,Moderate,26.0,26.0
+2018-2019,High,High,12.0,12.0
+2018-2019,Very High,Very High,8.0,8.0
+2019-2020,Very Low,Very Low,30.0,30.0
+2019-2020,Low,Low,28.0,28.0
+2019-2020,Moderate,Moderate,25.0,25.0
+2019-2020,High,High,10.0,10.0
+2019-2020,Very High,Very High,7.0,7.0
+2020-2021,Very Low,Very Low,26.0,26.0
+2020-2021,Low,Low,25.0,25.0
+2020-2021,Moderate,Moderate,26.0,26.0
+2020-2021,High,High,13.0,13.0
+2020-2021,Very High,Very High,10.0,10.0
+2021-2022,Very Low,Very Low,24.0,24.0
+2021-2022,Low,Low,23.0,23.0
+2021-2022,Moderate,Moderate,25.0,25.0
+2021-2022,High,High,15.0,15.0
+2021-2022,Very High,Very High,13.0,13.0
+2022-2023,Very Low,Very Low,22.0,22.0
+2022-2023,Low,Low,21.0,21.0
+2022-2023,Moderate,Moderate,26.0,26.0
+2022-2023,High,High,16.0,16.0
+2022-2023,Very High,Very High,15.0,15.0
+2023-2024,Very Low,Very Low,21.5,21.5
+2023-2024,Low,Low,20.5,20.5
+2023-2024,Moderate,Moderate,24.5,24.5
+2023-2024,High,High,14.5,14.5
+2023-2024,Very High,Very High,19.0,19.0
+2024-2025,Very Low,Very Low,21.6,21.6
+2024-2025,Low,Low,20.4,20.4
+2024-2025,Moderate,Moderate,23.5,23.5
+2024-2025,High,High,5.8,5.8
+2024-2025,Very High,Very High,28.7,28.7

@@ -1,0 +1,135 @@
+layer,year,class,percent,color
+ndvi,2015-2016,Very low vegetation,14.4,#D73027
+ndvi,2015-2016,Low vegetation,81.1,#FC8D59
+ndvi,2015-2016,Moderate vegetation,4.2,#FEE08B
+ndvi,2015-2016,High vegetation,0.3,#1A9850
+ndvi,2016-2017,Very low vegetation,8.4,#D73027
+ndvi,2016-2017,Low vegetation,79.9,#FC8D59
+ndvi,2016-2017,Moderate vegetation,11.3,#FEE08B
+ndvi,2016-2017,High vegetation,0.4,#1A9850
+ndvi,2017-2018,Very low vegetation,5.5,#D73027
+ndvi,2017-2018,Low vegetation,57.6,#FC8D59
+ndvi,2017-2018,Moderate vegetation,35.6,#FEE08B
+ndvi,2017-2018,High vegetation,1.3,#1A9850
+ndvi,2018-2019,Very low vegetation,6.4,#D73027
+ndvi,2018-2019,Low vegetation,65.0,#FC8D59
+ndvi,2018-2019,Moderate vegetation,27.8,#FEE08B
+ndvi,2018-2019,High vegetation,0.9,#1A9850
+ndvi,2019-2020,Very low vegetation,5.5,#D73027
+ndvi,2019-2020,Low vegetation,60.4,#FC8D59
+ndvi,2019-2020,Moderate vegetation,33.1,#FEE08B
+ndvi,2019-2020,High vegetation,1.1,#1A9850
+ndvi,2020-2021,Very low vegetation,6.7,#D73027
+ndvi,2020-2021,Low vegetation,65.6,#FC8D59
+ndvi,2020-2021,Moderate vegetation,26.8,#FEE08B
+ndvi,2020-2021,High vegetation,0.9,#1A9850
+ndvi,2021-2022,Very low vegetation,4.6,#D73027
+ndvi,2021-2022,Low vegetation,47.1,#FC8D59
+ndvi,2021-2022,Moderate vegetation,46.4,#FEE08B
+ndvi,2021-2022,High vegetation,1.9,#1A9850
+ndvi,2022-2023,Very low vegetation,4.8,#D73027
+ndvi,2022-2023,Low vegetation,52.3,#FC8D59
+ndvi,2022-2023,Moderate vegetation,41.5,#FEE08B
+ndvi,2022-2023,High vegetation,1.4,#1A9850
+ndvi,2023-2024,Very low vegetation,10.7,#D73027
+ndvi,2023-2024,Low vegetation,78.7,#FC8D59
+ndvi,2023-2024,Moderate vegetation,10.1,#FEE08B
+ndvi,2023-2024,High vegetation,0.5,#1A9850
+ndvi,2024-2025,Very low vegetation,10.2,#D73027
+ndvi,2024-2025,Low vegetation,79.3,#FC8D59
+ndvi,2024-2025,Moderate vegetation,10.0,#FEE08B
+ndvi,2024-2025,High vegetation,0.6,#1A9850
+ndwi,2015-2016,Very dry,40.5,#A6611A
+ndwi,2015-2016,Dry,58.9,#DFC27D
+ndwi,2015-2016,Moderate moisture,0.2,#80CDC1
+ndwi,2015-2016,High moisture,0.4,#018571
+ndwi,2016-2017,Very dry,51.6,#A6611A
+ndwi,2016-2017,Dry,47.6,#DFC27D
+ndwi,2016-2017,Moderate moisture,0.5,#80CDC1
+ndwi,2016-2017,High moisture,0.2,#018571
+ndwi,2017-2018,Very dry,66.0,#A6611A
+ndwi,2017-2018,Dry,33.3,#DFC27D
+ndwi,2017-2018,Moderate moisture,0.3,#80CDC1
+ndwi,2017-2018,High moisture,0.5,#018571
+ndwi,2018-2019,Very dry,58.2,#A6611A
+ndwi,2018-2019,Dry,41.1,#DFC27D
+ndwi,2018-2019,Moderate moisture,0.3,#80CDC1
+ndwi,2018-2019,High moisture,0.5,#018571
+ndwi,2019-2020,Very dry,68.0,#A6611A
+ndwi,2019-2020,Dry,31.3,#DFC27D
+ndwi,2019-2020,Moderate moisture,0.3,#80CDC1
+ndwi,2019-2020,High moisture,0.4,#018571
+ndwi,2020-2021,Very dry,62.6,#A6611A
+ndwi,2020-2021,Dry,36.7,#DFC27D
+ndwi,2020-2021,Moderate moisture,0.3,#80CDC1
+ndwi,2020-2021,High moisture,0.4,#018571
+ndwi,2021-2022,Very dry,78.7,#A6611A
+ndwi,2021-2022,Dry,20.6,#DFC27D
+ndwi,2021-2022,Moderate moisture,0.6,#80CDC1
+ndwi,2021-2022,High moisture,0.1,#018571
+ndwi,2022-2023,Very dry,73.9,#A6611A
+ndwi,2022-2023,Dry,25.3,#DFC27D
+ndwi,2022-2023,Moderate moisture,0.3,#80CDC1
+ndwi,2022-2023,High moisture,0.4,#018571
+ndwi,2023-2024,Very dry,43.6,#A6611A
+ndwi,2023-2024,Dry,55.7,#DFC27D
+ndwi,2023-2024,Moderate moisture,0.3,#80CDC1
+ndwi,2023-2024,High moisture,0.5,#018571
+ndwi,2024-2025,Very dry,44.8,#A6611A
+ndwi,2024-2025,Dry,54.4,#DFC27D
+ndwi,2024-2025,Moderate moisture,0.3,#80CDC1
+ndwi,2024-2025,High moisture,0.5,#018571
+nddi,2015-2016,Low drought stress,76.3,#267300
+nddi,2015-2016,Moderate drought stress,8.2,#FFFF00
+nddi,2015-2016,High drought stress,6.2,#FFA500
+nddi,2015-2016,Very high drought stress,9.3,#FF0000
+nddi,2016-2017,Low drought stress,70.8,#267300
+nddi,2016-2017,Moderate drought stress,11.1,#FFFF00
+nddi,2016-2017,High drought stress,7.6,#FFA500
+nddi,2016-2017,Very high drought stress,10.5,#FF0000
+nddi,2017-2018,Low drought stress,57.8,#267300
+nddi,2017-2018,Moderate drought stress,14.5,#FFFF00
+nddi,2017-2018,High drought stress,9.0,#FFA500
+nddi,2017-2018,Very high drought stress,18.7,#FF0000
+nddi,2018-2019,Low drought stress,56.2,#267300
+nddi,2018-2019,Moderate drought stress,10.7,#FFFF00
+nddi,2018-2019,High drought stress,11.0,#FFA500
+nddi,2018-2019,Very high drought stress,22.1,#FF0000
+nddi,2019-2020,Low drought stress,55.9,#267300
+nddi,2019-2020,Moderate drought stress,11.1,#FFFF00
+nddi,2019-2020,High drought stress,10.5,#FFA500
+nddi,2019-2020,Very high drought stress,22.6,#FF0000
+nddi,2020-2021,Low drought stress,60.5,#267300
+nddi,2020-2021,Moderate drought stress,12.1,#FFFF00
+nddi,2020-2021,High drought stress,9.0,#FFA500
+nddi,2020-2021,Very high drought stress,18.4,#FF0000
+nddi,2021-2022,Low drought stress,40.9,#267300
+nddi,2021-2022,Moderate drought stress,38.7,#FFFF00
+nddi,2021-2022,High drought stress,7.5,#FFA500
+nddi,2021-2022,Very high drought stress,12.9,#FF0000
+nddi,2022-2023,Low drought stress,65.4,#267300
+nddi,2022-2023,Moderate drought stress,14.8,#FFFF00
+nddi,2022-2023,High drought stress,7.4,#FFA500
+nddi,2022-2023,Very high drought stress,12.4,#FF0000
+nddi,2023-2024,Low drought stress,67.7,#267300
+nddi,2023-2024,Moderate drought stress,9.2,#FFFF00
+nddi,2023-2024,High drought stress,8.5,#FFA500
+nddi,2023-2024,Very high drought stress,14.5,#FF0000
+nddi,2024-2025,Low drought stress,68.9,#267300
+nddi,2024-2025,Moderate drought stress,9.5,#FFFF00
+nddi,2024-2025,High drought stress,7.2,#FFA500
+nddi,2024-2025,Very high drought stress,14.4,#FF0000
+landcover,Static,Tree cover,0.9,#267300
+landcover,Static,Shrubland,10.2,#70A800
+landcover,Static,Grassland / sparse vegetation,76.7,#B5E61D
+landcover,Static,Agricultural areas,2.1,#FFFF00
+landcover,Static,Urban areas,2.0,#A6A6A6
+landcover,Static,Bare / sparse soil,6.9,#D99058
+landcover,Static,Water / wetlands,1.2,#0070FF
+dem,Static,Low elevation,33.5,#FFFFCC
+dem,Static,Medium elevation,59.3,#C2E699
+dem,Static,High elevation,7.2,#78C679
+slope,Static,Flat,0.0,#FFFFCC
+slope,Static,Gentle slope,0.9,#FED976
+slope,Static,Moderate slope,10.3,#FD8D3C
+slope,Static,Steep slope,88.8,#BD0026

@@ -1,0 +1,13 @@
+﻿hydrological_year,sentinel2_image_entries,ndvi_products,ndwi_products,nddi_products,derived_index_products,annual_risk_maps,environmental_layers,total_generated_geospatial_products,products_per_image,counting_note
+2015-2016,55,55,55,55,165,1,0,166,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2016-2017,121,121,121,121,363,1,0,364,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2017-2018,245,245,245,245,735,1,0,736,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2018-2019,253,253,253,253,759,1,0,760,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2019-2020,215,215,215,215,645,1,0,646,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2020-2021,222,222,222,222,666,1,0,667,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2021-2022,232,232,232,232,696,1,0,697,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2022-2023,204,204,204,204,612,1,0,613,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2023-2024,227,227,227,227,681,1,0,682,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+2024-2025,300,300,300,300,900,1,0,901,3,"Each Sentinel-2 image generates NDVI, NDWI and NDDI; RF risk map is annual, not per image."
+Static environmental layers,0,0,0,0,0,0,3,3,,"DEM SRTM, slope from SRTM and land cover."
+TOTAL,2074,2074,2074,2074,6222,10,3,6235,3,"Total = 2,074 × 3 spectral index products + 10 annual risk maps + 3 environmental layers."

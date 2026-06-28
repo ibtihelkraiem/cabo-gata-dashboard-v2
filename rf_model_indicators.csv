@@ -1,0 +1,6 @@
+Indicator,Result_Value,Unit
+Training sample size,2829,samples
+Testing sample size,1171,samples
+Overall Accuracy,94.53,%
+Kappa coefficient,0.932,coefficient
+Number of trees,150,trees
